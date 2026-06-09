@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front-End Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-card">
+
+        <h2>แบบฟอร์มลงทะเบียนเรียน Front-End Development</h2>
+
+        <form>
+
+            <!-- Text Box -->
+            <div class="form-group">
+                <label for="fullname">ชื่อ - นามสกุล</label>
+                <input type="text" id="fullname" placeholder="กรอกชื่อ-นามสกุล">
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" placeholder="example@email.com">
+            </div>
+
+            <!-- Password -->
+            <div class="form-group">
+                <label for="password">รหัสผ่าน</label>
+                <input type="password" id="password" placeholder="กรอกรหัสผ่าน">
+            </div>
+
+            <!-- Radio Button -->
+            <div class="form-group">
+                <label>เพศ</label>
+
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="gender">
+                        ชาย
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender">
+                        หญิง
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender">
+                        อื่นๆ
+                    </label>
+                </div>
+            </div>
+
+            <!-- Select -->
+            <div class="form-group">
+                <label>ระดับการศึกษา</label>
+
+                <select>
+                    <option>-- เลือกระดับการศึกษา --</option>
+                    <option>มัธยมศึกษา</option>
+                    <option>ปวช.</option>
+                    <option>ปวส.</option>
+                    <option>ปริญญาตรี</option>
+                    <option>ปริญญาโท</option>
+                </select>
+            </div>
+
+            <!-- Textarea -->
+            <div class="form-group">
+                <label>ประสบการณ์ด้าน Front-End</label>
+
+                <textarea rows="4" placeholder="อธิบายประสบการณ์ของคุณ"></textarea>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="form-group">
+
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox">
+                        ยอมรับเงื่อนไขการใช้งาน
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit">
+                สมัครสมาชิก
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
